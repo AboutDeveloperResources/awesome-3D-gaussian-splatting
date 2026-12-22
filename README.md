@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`b6cc63e75c2969ed3c685f23c784f3438f54793d`](https://github.com/MrNeRF/awesome-3D-gaussian-splatting/commit/b6cc63e75c2969ed3c685f23c784f3438f54793d)。
+- 本次更新区间内未确认可用的稳定版本标签，保留同步前的提交作为回溯点。
+
+----
+
 # Awesome 3D Gaussian Splatting Resources 
 
 A curated list of papers and open-source resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge of research in the coming months. If you have any additions or suggestions, feel free to contribute. Additional resources like blog posts, videos, etc. are also welcome.
